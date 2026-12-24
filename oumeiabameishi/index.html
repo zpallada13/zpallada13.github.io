@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美A_欧美A品牌官网_欧美A美式复古风格</title>
+<meta name="description" content="欧美A品牌官网：专注美式复古风格的欧美A服饰与家居，提供当季新品、品牌故事、明星造型、门店服务与会员资讯，探索欧美A的日常美学。">
+<meta name="keywords" content="欧美A,欧美A官网,欧美A品牌,美式复古,欧美A服饰">
+<link rel="canonical" href="https://www.oumeia.example.com/">
+<style>
+:root{
+  --main:#7a3b2e;
+  --main-dark:#5c2a20;
+  --accent:#d98c4a;
+  --ink:#22201e;
+  --sub:#6b6560;
+  --line:#e6e1dc;
+  --bg:#f7f4f1;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(60,40,30,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.02em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:var(--main);color:#fff;padding:.5em 1em;border-radius:8px;z-index:99;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  width:min(1180px,92vw);margin:0 auto;
+  display:flex;align-items:center;gap:1.2rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.14em;
+  color:var(--main);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{margin-left:auto;}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  font-size:.95rem;color:var(--sub);transition:.2s;
+}
+.nav a:hover{background:rgba(122,59,46,.08);color:var(--main);}
+.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.menu-btn{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--main);
+}
+@media (max-width:900px){
+  .menu-btn{display:block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+       display:none;padding:.5rem 4vw 1rem;box-shadow:var(--shadow);}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.1rem;}
+  .nav a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#2f1d18 0%,#5c2a20 48%,#7a3b2e 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(217,140,74,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  width:min(1180px,92vw);margin:0 auto;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  border:1px solid rgba(255,255,255,.45);border-radius:999px;
+  padding:.25rem .9rem;margin-bottom:1rem;
+}
+.hero h1{color:#fff;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p{color:rgba(255,255,255,.86);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;transition:.22s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#231410;}
+.btn-primary:hover{background:#efaa68;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.36);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+@media (max-width:820px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-figure{order:-1;}
+  .hero-figure img{aspect-ratio:16/10;}
+}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--main);background:rgba(122,59,46,.08);
+  padding:.2rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--sub);}
+.alt{background:#fff;}
+
+/* feature grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(60,40,30,.14);border-color:rgba(217,140,74,.55);}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#eee;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-body{padding:1.15rem 1.25rem 1.35rem;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{color:var(--sub);font-size:.94rem;margin-bottom:.8rem;}
+.meta{font-size:.82rem;color:#9a938c;display:flex;gap:.8rem;flex-wrap:wrap;}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;color:var(--sub);cursor:pointer;transition:.2s;
+}
+.chip-btn:hover{border-color:var(--main);color:var(--main);}
+.chip-btn.active{background:var(--main);color:#fff;border-color:var(--main);}
+.like-btn.active{background:#f3d9c6;border-color:var(--accent);color:var(--main-dark);}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar input[type="search"]{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;
+  font-size:.92rem;min-width:min(260px,80vw);background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.filter-bar .count{font-size:.85rem;color:var(--sub);margin-left:auto;}
+.empty-tip{display:none;text-align:center;color:var(--sub);padding:2rem 0;}
+.empty-tip.show{display:block;}
+
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.story-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.story-figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+@media (max-width:820px){.story{grid-template-columns:1fr;}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;}
+.stat{background:rgba(122,59,46,.06);border-radius:12px;padding:1rem;text-align:center;}
+.stat strong{display:block;font-size:1.5rem;color:var(--main);}
+.stat span{font-size:.82rem;color:var(--sub);}
+@media (max-width:560px){.stats{grid-template-columns:1fr 1fr;}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--main);font-size:1.25rem;transition:.25s;}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:1rem;}
+.faq-a p{color:var(--sub);font-size:.94rem;margin:0;}
+
+/* cta band */
+.cta{
+  background:linear-gradient(135deg,#5c2a20,#7a3b2e 60%,#8f4a36);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin-bottom:.3rem;}
+.cta p{color:rgba(255,255,255,.86);margin:0;max-width:38em;}
+
+/* footer */
+.site-footer{background:#241813;color:rgba(255,255,255,.78);padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent);}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(90,50,35,.32);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#hero" aria-label="欧美A首页">欧美<span>A</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero">首页</a></li>
+        <li><a href="#products">当季新品</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#looks">明星造型</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系门店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">EST. 2014 · SHANGHAI</span>
+      <h1>欧美A：把<em>美式复古</em>穿进日常的品牌</h1>
+      <p>自2014年于上海创立，欧美A专注美式复古与工装灵感的生活服饰。我们相信衣着是生活态度的延伸——用扎实的面料、克制的剪裁与耐看的色彩，为每一件单品留下可以穿很多年的理由。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">浏览当季新品</a>
+        <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=70" alt="欧美A美式复古风格女装陈列，暖色调牛仔与工装外套" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="products" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">当季新品</span>
+      <h2>欧美A当季新品：美式复古的单品清单</h2>
+      <p>本季欧美A以“旧物新穿”为线索，推出牛仔、灯芯绒、帆布与羊毛四组单品。你可以直接搜索关键词或点击标签筛选，快速找到心仪的款式。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <input type="search" id="searchInput" placeholder="搜索：牛仔 / 灯芯绒 / 羊毛…" aria-label="搜索欧美A新品">
+      <button class="chip-btn active" data-filter="all">全部</button>
+      <button class="chip-btn" data-filter="denim">牛仔</button>
+      <button class="chip-btn" data-filter="corduroy">灯芯绒</button>
+      <button class="chip-btn" data-filter="wool">羊毛</button>
+      <span class="count" id="resultCount" aria-live="polite">共 6 件</span>
+    </div>
+
+    <div class="grid grid-3" id="productGrid">
+      <article class="card" data-cat="denim" data-name="欧美A复古直筒牛仔裤">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=70" alt="欧美A复古直筒牛仔裤，经典的做旧水洗蓝" loading="lazy"></div>
+        <div class="card-body">
+          <h3>复古直筒牛仔裤</h3>
+          <p>13盎司赤耳丹宁，低腰直筒版型，落色自然，适合与工装外套叠穿。</p>
+          <div class="meta"><span>¥699</span><span>2026秋冬</span></div>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-base="128">♡ 喜欢 <span class="num">128</span></button>
+            <button class="chip-btn fav-btn">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="corduroy" data-name="欧美A灯芯绒工装夹克">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=900&q=70" alt="欧美A灯芯绒工装夹克，焦糖色粗条纹面料" loading="lazy"></div>
+        <div class="card-body">
+          <h3>灯芯绒工装夹克</h3>
+          <p>八坑粗灯芯绒，焦糖与橄榄绿双色，胸前双贴袋设计，男女同款。</p>
+          <div class="meta"><span>¥899</span><span>2026秋冬</span></div>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-base="96">♡ 喜欢 <span class="num">96</span></button>
+            <button class="chip-btn fav-btn">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="wool" data-name="欧美A羊毛混纺开衫">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=900&q=70" alt="欧美A羊毛混纺开衫，燕麦色针织质感" loading="lazy"></div>
+        <div class="card-body">
+          <h3>羊毛混纺开衫</h3>
+          <p>50%羊毛混纺，燕麦与炭灰两色，落肩廓形，内搭T恤即可出门。</p>
+          <div class="meta"><span>¥759</span><span>2026秋冬</span></div>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-base="141">♡ 喜欢 <span class="num">141</span></button>
+            <button class="chip-btn fav-btn">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="denim" data-name="欧美A牛仔衬衫外套">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=70" alt="欧美A牛仔衬衫外套，浅蓝水洗做旧效果" loading="lazy"></div>
+        <div class="card-body">
+          <h3>牛仔衬衫外套</h3>
+          <p>可当衬衫也可当外套的中厚牛仔，袖口可翻折，适合换季通勤。</p>
+          <div class="meta"><span>¥559</span><span>2026秋冬</span></div>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-base="77">♡ 喜欢 <span class="num">77</span></button>
+            <button class="chip-btn fav-btn">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="corduroy" data-name="欧美A灯芯绒阔腿裤">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=70" alt="欧美A灯芯绒阔腿裤，深棕色垂坠版型" loading="lazy"></div>
+        <div class="card-body">
+          <h3>灯芯绒阔腿裤</h3>
+          <p>高腰阔腿剪裁，垂坠感好，配短款夹克比例更利落。</p>
+          <div class="meta"><span>¥629</span><span>2026秋冬</span></div>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-base="88">♡ 喜欢 <span class="num">88</span></button>
+            <button class="chip-btn fav-btn">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="wool" data-name="欧美A羊毛格纹围巾">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=900&q=70" alt="欧美A羊毛格纹围巾，红棕与米色格纹" loading="lazy"></div>
+        <div class="card-body">
+          <h3>羊毛格纹围巾</h3>
+          <p>经典欧美A格纹图案，加厚织法，冬季出门的收尾单品。</p>
+          <div class="meta"><span>¥299</span><span>2026秋冬</span></div>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-base="63">♡ 喜欢 <span class="num">63</span></button>
+            <button class="chip-btn fav-btn">＋ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的欧美A单品，换个关键词试试，比如“牛仔”或“羊毛”。</p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="story">
+      <div>
+        <span class="tag">品牌故事</span>
+        <h2>从一间街角买手店，到完整的欧美A服饰线</h2>
+        <p>2014年，欧美A的第一家门店开在上海街角，只有二十平方米，货架上摆着从美国与欧洲淘回的古着牛仔。创始人林述在访谈里说过：我们不做夸张的潮流，只想把耐穿、好搭配的衣服留给普通人。</p>
+        <p>十年之后，欧美A已经拥有完整的设计与打版团队，面料从日本冈山丹宁到意大利羊毛混纺都有稳定供应。我们坚持低饱和配色与可修补结构，让每一件衣服都有被穿旧的资格。</p>
+        <p>今天，欧美A在六个城市设有直营门店，线上商城同步发售。品牌仍保留每周一次的“旧衣修补日”，欢迎你把穿旧的衣服带回门店，我们一起让它继续发光。</p>
+        <div class="stats">
+          <div class="stat"><strong>10年</strong><span>品牌沉淀</span></div>
+          <div class="stat"><strong>6城</strong><span>直营门店</span></div>
+          <div class="stat"><strong>42万</strong><span>会员用户</span></div>
+        </div>
+      </div>
+      <figure class="story-figure">
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=70" alt="欧美A门店内部陈列，原木货架与复古服饰" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="looks" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">明星造型</span>
+      <h2>欧美A造型档案：他们怎么穿我们的单品</h2>
+      <p>以下造型来自欧美A与造型师合作的秋冬企划，重点展示单品之间的颜色配合与版型比例，供你在家试穿时参考。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=70" alt="模特身穿欧美A牛仔外套与格纹围巾的城市街拍" loading="lazy"></div>
+        <div class="card-body">
+          <h3>牛仔外套 + 格纹围巾</h3>
+          <p>浅蓝牛仔外套搭配红棕格纹围巾，色彩来自同一暖调区间，下装选择深色直筒裤压住整体重心，冬季通勤的常用组合。</p>
+          <div class="meta"><span>造型建议</span><span>2026秋冬企划</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=70" alt="模特身穿欧美A羊毛开衫与阔腿裤的室内造型" loading="lazy"></div>
+        <div class="card-body">
+          <h3>羊毛开衫 + 阔腿裤</h3>
+          <p>燕麦色开衫配深棕阔腿裤，宽松但不松垮，关键在于肩线落点与裤长刚好盖住鞋面。</p>
+          <div class="meta"><span>造型建议</span><span>2026秋冬企划</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2>关于欧美A的常见问题</h2>
+      <p>我们整理了用户咨询最多的几个问题，点击即可展开查看。若仍无法解决，可到页面底部查看门店联系方式。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">欧美A的尺码怎么选？</button>
+        <div class="faq-a"><p>欧美A整体偏宽松版型，日常尺码即可；如果你喜欢利落合身，建议选小一码。详情页已标注肩宽、胸围与衣长，可直接对照自己的外套测量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">欧美A支持门店试穿与预约吗？</button>
+        <div class="faq-a"><p>支持。你可以通过门店电话预约当季新品的试穿时段，预约后我们会为你预留试衣间，并提前准备好对应尺码。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">欧美A的牛仔单品如何保养？</button>
+        <div class="faq-a"><p>首次穿着前建议以冷水加少量中性洗涤剂手洗，翻面阴干，避免长时间暴晒。牛仔的落色属于面料特性，属于正常现象。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">欧美A的旧衣修补日怎么参加？</button>
+        <div class="faq-a"><p>每周六下午在直营门店开放，带着你的旧衣到店登记即可，基础缝补与纽扣更换免费，复杂改造会先给出报价。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>到欧美A门店，聊一聊你的穿搭</h2>
+        <p>上海·南京西路旗舰店｜北京·三里屯店｜成都·太古里店。营业时间 10:00–22:00，欢迎预约试穿与旧衣修补。</p>
+      </div>
+      <a class="btn btn-primary" href="#hero">回到页面顶部</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>欧美A</h3>
+        <p style="font-size:.9rem">欧美A是一个以美式复古为核心的服饰品牌，坚持耐看配色、扎实面料与可修补结构，让衣服陪伴更久。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#products">当季新品</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#looks">明星造型</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>门店</h3>
+        <ul>
+          <li>上海 南京西路旗舰店</li>
+          <li>北京 三里屯店</li>
+          <li>成都 太古里店</li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#contact">会员资讯</a></li>
+          <li><a href="#contact">旧衣修补日</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 欧美A 版权所有</span>
+      <span>美式复古 · 日常可穿 · 用心做衣</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"欧美A",
+  "alternateName":"欧美A美式复古",
+  "url":"https://www.oumeia.example.com/",
+  "logo":"https://www.oumeia.example.com/logo.png",
+  "slogan":"把美式复古穿进日常",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "description":"欧美A是以美式复古为核心的服饰品牌，提供牛仔、灯芯绒、羊毛等品类的日常单品。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧美A品牌官网",
+  "url":"https://www.oumeia.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.oumeia.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('nav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip-btn'));
+  var countEl=document.getElementById('resultCount');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      if(okCat&&okKw){card.style.display='';shown++;}else{card.style.display='none';}
+    });
+    countEl.textContent='共 '+shown+' 件';
+    emptyTip.classList.toggle('show',shown===0);
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-base'),10);
+      var liked=btn.classList.toggle('active');
+      numEl.textContent=liked?base+1:base;
+      showToast(liked?'已加入喜欢':'已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'✓ 已收藏':'＋ 收藏';
+      showToast(on?'已收藏该单品':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
