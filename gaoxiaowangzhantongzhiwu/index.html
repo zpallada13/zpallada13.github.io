@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高校网站通知乌龙_通知误发案例_高校公告失误观察</title>
+<meta name="description" content="高校网站通知乌龙专题页，梳理通知误发、错跳转与公告撤回的典型案例，提供核查流程与发布规范建议。">
+<meta name="keywords" content="高校网站通知乌龙,通知误发,高校公告失误,公告撤回,校园通知核查">
+<link rel="canonical" href="https://www.example.edu-tongzhi.cn/">
+<meta property="og:title" content="高校网站通知乌龙_通知误发案例_高校公告失误观察">
+<meta property="og:description" content="高校网站通知乌龙专题页，梳理通知误发、错跳转与公告撤回的典型案例，提供核查流程与发布规范建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4f8a;
+  --brand-2:#2f7fb8;
+  --accent:#e6a23c;
+  --ink:#1b2430;
+  --ink-2:#3c4a5c;
+  --muted:#6c7a8a;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#2e8b6d;
+  --danger:#c1462f;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,79,138,.10);
+  --shadow-2:0 4px 14px rgba(31,79,138,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.16rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.primary ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.primary a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.primary a:hover{background:rgba(47,127,184,.12);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:42px;height:38px;font-size:1.2rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  nav.primary{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.1rem}
+  nav.primary a{padding:.7rem .9rem;border-radius:10px}
+}
+.hero{
+  background:
+    radial-gradient(1200px 500px at 12% -10%, rgba(47,127,184,.20), transparent 60%),
+    linear-gradient(180deg,#eef4fb 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(31,79,138,.09);color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.06em;
+}
+h1{font-size:clamp(1.7rem,3.4vw,2.55rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+h1 .hl{color:var(--brand);border-bottom:4px solid rgba(230,162,60,.6)}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.25rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-2)}
+.btn-primary:hover{background:#183f70;transform:translateY(-1px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-1px);text-decoration:none}
+.hero-art{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-art img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-art figcaption{padding:.7rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;box-shadow:var(--shadow-2)}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--muted)}
+section{padding:3rem 0}
+@media (max-width:640px){section{padding:2.2rem 0}}
+.sec-head{max-width:46em;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow-2);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(47,127,184,.45)}
+.card h3{margin:.1rem 0 0;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:rgba(47,127,184,.12);color:var(--brand);
+}
+.tag.warn{background:rgba(230,162,60,.16);color:#96620a}
+.tag.bad{background:rgba(193,70,47,.12);color:var(--danger)}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;font-size:.82rem;color:var(--muted)}
+.mini-actions{display:flex;gap:.5rem}
+.mini-actions button{
+  background:#f2f6fb;border:1px solid var(--line);border-radius:999px;padding:.25rem .6rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+}
+.mini-actions button:hover{background:rgba(47,127,184,.12);border-color:var(--brand-2);color:var(--brand)}
+.mini-actions button.liked{background:rgba(193,70,47,.10);border-color:var(--danger);color:var(--danger)}
+.mini-actions button.saved{background:rgba(230,162,60,.16);border-color:var(--accent);color:#96620a}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.2rem}
+.filters button{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .18s;
+}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filters button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:230px;flex:1;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.9rem;background:transparent;color:var(--ink);min-width:0}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.84rem;cursor:pointer;font-weight:700;
+}
+.search-box button:hover{background:#183f70}
+.empty-tip{display:none;color:var(--muted);font-size:.9rem;padding:.6rem 0}
+.empty-tip.show{display:block}
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(180deg,var(--brand-2),rgba(47,127,184,.15))}
+.tl-item{position:relative;margin-bottom:1.4rem}
+.tl-item::before{content:"";position:absolute;left:-1.32rem;top:.45rem;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--brand-2)}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item time{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.tl-item p{margin:.2rem 0 0;font-size:.94rem;color:var(--ink-2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.figure-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.figure-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.8rem 1rem;font-size:.86rem;color:var(--muted)}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.checklist li{
+  display:flex;gap:.75rem;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem .95rem;font-size:.95rem;box-shadow:var(--shadow-2);
+}
+.checklist .num{
+  flex:0 0 26px;height:26px;border-radius:8px;background:rgba(47,127,184,.14);color:var(--brand);
+  font-weight:800;font-size:.82rem;display:grid;place-items:center;
+}
+.quote{
+  background:linear-gradient(135deg,#1f4f8a,#2f7fb8);color:#fff;border-radius:var(--radius);
+  padding:1.6rem 1.7rem;box-shadow:var(--shadow);
+}
+.quote p{margin:0 0 .8rem;font-size:1.02rem;line-height:1.85}
+.quote cite{font-style:normal;font-size:.86rem;opacity:.9}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  margin-bottom:.7rem;box-shadow:var(--shadow-2);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;list-style:none;position:relative;
+  font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details[open]{border-color:rgba(47,127,184,.4)}
+.faq p{padding:0 1rem 1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+.banner{
+  background:linear-gradient(135deg,#eef4fb,#e8f0fa);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem 1.7rem;display:flex;flex-wrap:wrap;gap:1rem;
+  align-items:center;justify-content:space-between;margin-top:1.2rem;
+}
+.banner p{margin:0;color:var(--ink-2);max-width:40em}
+.input-group{display:flex;gap:.5rem;flex-wrap:wrap}
+.input-group input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.65rem .9rem;
+  font-size:.9rem;min-width:200px;color:var(--ink);
+}
+footer.site{
+  background:#132743;color:#c9d7e8;padding:2.4rem 0 1.4rem;margin-top:2rem;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:780px){footer.site .cols{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+footer.site a{color:#c9d7e8;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.84rem;color:#93a7bf;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,14px);
+  background:#132743;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(19,39,67,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.modal .close{
+  float:right;background:transparent;border:1px solid var(--line);border-radius:999px;
+  width:34px;height:34px;cursor:pointer;color:var(--ink-2);font-size:1rem;
+}
+.modal .close:hover{border-color:var(--brand-2);color:var(--brand)}
+.form-row{display:grid;gap:.5rem;margin:.8rem 0}
+.form-row label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.form-row input,.form-row textarea,.form-row select{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.form-row textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.8rem}
+.pill-badge{
+  display:inline-flex;align-items:center;gap:.35rem;background:rgba(46,139,109,.12);
+  color:var(--ok);border-radius:999px;padding:.2rem .7rem;font-size:.78rem;font-weight:700;
+}
+.article-list{display:grid;gap:.9rem}
+.article-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;box-shadow:var(--shadow-2);transition:transform .2s,box-shadow .2s;
+}
+.article-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article-item img{aspect-ratio:4/3;object-fit:cover;border-radius:10px;width:100%}
+.article-item h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.article-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+@media (max-width:620px){
+  .article-item{grid-template-columns:1fr}
+  .article-item img{aspect-ratio:16/9}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.edu-tongzhi.cn/#website",
+      "url":"https://www.example.edu-tongzhi.cn/",
+      "name":"高校网站通知乌龙",
+      "description":"高校网站通知乌龙专题页，梳理通知误发、错跳转与公告撤回的典型案例，提供核查流程与发布规范建议。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.example.edu-tongzhi.cn/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example.edu-tongzhi.cn/#organization",
+      "name":"高校网站通知乌龙观察",
+      "url":"https://www.example.edu-tongzhi.cn/",
+      "description":"关注高校网站通知乌龙、通知误发与公告纠错机制的校园信息观察平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.example.edu-tongzhi.cn/#faqqueue",
+      "mainEntity":[
+        {"@type":"Question","name":"高校网站通知乌龙最常见的形式是什么？","acceptedAnswer":{"@type":"Answer","text":"常见形式包括通知误发、正文错版、附件错挂、跳转链接指向无关页面以及撤回公告未同步清理，多发生在多校区、多系统并行发布的场景。"}},
+        {"@type":"Question","name":"发现高校网站通知乌龙后应如何反馈？","acceptedAnswer":{"@type":"Answer","text":"优先截图保留页面地址与发布时间，向学校信息公开电话、通知发布部门或网站管理员反馈，同时可提交页面纠错单，避免转发扩散未经核实的信息。"}},
+        {"@type":"Question","name":"通知发布后多久内完成复核比较合理？","acceptedAnswer":{"@type":"Answer","text":"一般建议在发布后30分钟内完成首轮复核，重点核对对象、时间、地点、附件与链接，涉及招生、考试、奖助学金的公告应执行双人复核。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo" aria-label="高校网站通知乌龙 品牌标识"><span class="dot" aria-hidden="true"></span>高校网站通知乌龙</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav class="primary" id="primaryNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#cases">典型乌龙</a></li>
+        <li><a href="#review">核查流程</a></li>
+        <li><a href="#timeline">事件脉络</a></li>
+        <li><a href="#articles">观察文章</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#submit">线索入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园信息观察 · 通知发布质量</span>
+        <h1>高校网站通知乌龙：从<span class="hl">通知误发</span>到<span class="hl">公告纠错</span>的真实观察</h1>
+        <p class="lead">高校网站通知乌龙并非孤例。多校区并行、系统接口切换、临时改期、附件错挂，都可能让一条本应严肃的校园通知变成“乌龙”。本页汇集典型案例、核查流程与发布规范建议，帮助师生快速辨别、及时反馈。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看典型案例</a>
+          <a class="btn btn-ghost" href="#review">了解核查流程</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>6类</strong><span>常见乌龙形态</span></div>
+          <div class="stat"><strong>5步</strong><span>通知发布核查法</span></div>
+          <div class="stat"><strong>30分钟</strong><span>建议首轮复核时限</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80" alt="高校校园网站通知发布页面与学生在公告栏前查看信息的场景" loading="lazy" width="1200" height="750">
+        <figcaption>高校公告栏与线上通知并行，任何一处版本不一致都可能引发通知乌龙。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cases &amp; Patterns</span>
+        <h2 id="cases-title">高校网站通知乌龙的六种典型形态</h2>
+        <p>从通知误发到公告撤回，校园信息链路里最容易被忽略的环节，往往就是乌龙开始的地方。可按类型筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="案例类型筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="误发">通知误发</button>
+        <button data-filter="错版">正文错版</button>
+        <button data-filter="跳转">链接跳转</button>
+        <button data-filter="附件">附件错挂</button>
+        <button data-filter="撤回">撤回不同步</button>
+        <span class="search-box">
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词，如：奖学金、选课" aria-label="搜索案例">
+          <button type="button" id="caseSearchBtn">筛选</button>
+        </span>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的案例，换一个关键词再试试。</p>
+
+      <div class="cards" id="caseList">
+        <article class="card" data-type="误发" data-text="研究生院 复试通知 误发 群发 范围错误">
+          <span class="tag warn">通知误发</span>
+          <h3>复试通知误发到全年级邮箱</h3>
+          <p>某校研究生院群发复试安排时选错收件组，导致未进入复试名单的同学也收到通知。随后网站发布更正说明，教务处同步关闭旧链接。</p>
+          <div class="meta-row">
+            <span>2026-11-18</span>
+            <span class="mini-actions"><button type="button" class="like" data-count="42">赞 42</button><button type="button" class="save">收藏</button></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="错版" data-text="选课 时间表 正文错版 时间冲突 教务">
+          <span class="tag">正文错版</span>
+          <h3>选课时间表沿用上一学期版本</h3>
+          <p>教务通知正文未更新开放时间，附件却是新学期表格，两个版本互相矛盾。纠错公告发布后，学生事务中心在办事大厅增加一处纸质提示。</p>
+          <div class="meta-row">
+            <span>2026-09-03</span>
+            <span class="mini-actions"><button type="button" class="like" data-count="57">赞 57</button><button type="button" class="save">收藏</button></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="跳转" data-text="报名系统 链接 跳转 测试环境 招生">
+          <span class="tag bad">链接跳转</span>
+          <h3>报名入口指向测试环境页面</h3>
+          <p>招生季一条通知中的报名链接误指向测试环境，页面能打开但无法提交材料。网信部门在公告下方补充正确入口，并说明不影响已提交数据。</p>
+          <div class="meta-row">
+            <span>2026-12-02</span>
+            <span class="mini-actions"><button type="button" class="like" data-count="31">赞 31</button><button type="button" class="save">收藏</button></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="附件" data-text="奖学金 公示 附件 错挂 名单">
+          <span class="tag warn">附件错挂</span>
+          <h3>奖学金公示附件错挂另一学院名单</h3>
+          <p>公示通知正文写明本院评审结果，附件却上传了另一学院名单。学校在两个工作日内完成附件替换，并补充说明原附件已作废。</p>
+          <div class="meta-row">
+            <span>2026-10-21</span>
+            <span class="mini-actions"><button type="button" class="like" data-count="26">赞 26</button><button type="button" class="save">收藏</button></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="撤回" data-text="讲座 地点变更 旧通知 未撤回 校区">
+          <span class="tag bad">撤回不同步</span>
+          <h3>讲座改期后旧通知仍挂在首页</h3>
+          <p>主讲人临时调整，学院发布了新的时间地点，但首页轮播与旧通知未同步撤回，造成两个版本同时存在。信息办随后建立撤回清单。</p>
+          <div class="meta-row">
+            <span>2026-08-14</span>
+            <span class="mini-actions"><button type="button" class="like" data-count="38">赞 38</button><button type="button" class="save">收藏</button></span>
+          </div>
+        </article>
+
+        <article class="card" data-type="误发" data-text="考试 考场调整 通知误发 多校区">
+          <span class="tag warn">通知误发</span>
+          <h3>多校区考场调整通知发错校区</h3>
+          <p>考试周期间，某校区教务办将调整通知误发至另一校区站点，造成短暂混乱。两地教务同步发布对照表并保留答疑电话。</p>
+          <div class="meta-row">
+            <span>2026-12-16</span>
+            <span class="mini-actions"><button type="button" class="like" data-count="45">赞 45</button><button type="button" class="save">收藏</button></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Checklist</span>
+        <h2 id="review-title">高校网站通知乌龙的五步核查流程</h2>
+        <p>把核查动作前置到发布之前，是减少公告失误最有效的方式。以下流程适用于招生、考试、奖助、选课等高频通知场景。</p>
+      </div>
+      <div class="split">
+        <ul class="checklist">
+          <li><span class="num">1</span><span><strong>明确对象与范围</strong>：核对通知面向的学院、年级、校区与人群，避免群发范围越界。</span></li>
+          <li><span class="num">2</span><span><strong>双人核对正文</strong>：时间、地点、联系人、截止日期逐项比对，正文与附件采用同一版本。</span></li>
+          <li><span class="num">3</span><span><strong>逐条点开链接</strong>：报名入口、附件下载、跳转页面必须在发布前实际打开一次。</span></li>
+          <li><span class="num">4</span><span><strong>核对发布与撤回</strong>：旧版本同步下线，首页轮播、站内推送、公众号分发保持同一时间点。</span></li>
+          <li><span class="num">5</span><span><strong>保留纠错通道</strong>：通知下方留下发布部门与纠错方式，发现错误后及时发布更正说明。</span></li>
+        </ul>
+        <div>
+          <figure class="figure-card">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=80" alt="工作人员在电脑前逐项核验高校网站通知正文与附件版本" loading="lazy" width="1000" height="667">
+            <figcaption>双人复核是降低公告失误成本的关键动作。</figcaption>
+          </figure>
+          <div class="quote">
+            <p>“通知乌龙最怕的不是出错，而是错了以后没人知道该去哪里改。把纠错入口写进通知末尾，比事后解释更有价值。”</p>
+            <cite>—— 校园信息发布规范研究小组</cite>
+          </div>
+        </div>
+      </div>
+      <div class="banner">
+        <p><strong>小贴士：</strong>遇到疑似高校网站通知乌龙，先截图并记录页面地址与发布时间，再向发布部门反馈，避免未经核实的信息在群聊中被反复转发。</p>
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timeline-title">近期校园通知乌龙事件脉络</h2>
+        <p>按时间回看校园通知纠错与发布规范变化，可以更清晰地看到哪些环节最需要被补上。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-20">2026年12月20日</time>
+          <h3>多校区通知分发清单上线</h3>
+          <p>部分高校在通知发布后台增加校区、学院两级确认项，减少误发到错误站点的概率，并要求撤回操作同步通知分发渠道。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-05">2026年12月5日</time>
+          <h3>报名链接抽检机制被写入发布规范</h3>
+          <p>针对报名入口跳转异常，多校要求通知发布前由另一名工作人员逐条点开链接，记录可访问状态与跳转目标。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>更正说明模板开始统一</h3>
+          <p>更正公告需要写明原通知标题、错误内容、更正后内容与生效时间，方便师生快速判断是否影响自身安排。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>附件版本校验提醒进入培训内容</h3>
+          <p>在奖助学金公示、名单类通知中，附件错挂问题被重点提醒，要求文件名带明确学院与批次信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2 id="articles-title">高校网站通知乌龙观察文章</h2>
+        <p>从制度、流程与工具三个角度，拆解通知误发背后的共性原因，给出可落地的改进办法。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80" alt="高校信息发布部门桌面上的公告文本与核对清单" loading="lazy" width="600" height="450">
+          <div>
+            <h3>为什么通知误发总在学期初集中出现</h3>
+            <p>学期初通知量大、时间紧、多人协作，正文与附件由不同人准备，版本很容易错位。把发布前核对做成固定表格，比事后解释更省力，也能显著减少高校网站通知乌龙的发生。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="学生在校园内查看手机上的高校公告更正说明" loading="lazy" width="600" height="450">
+          <div>
+            <h3>公告撤回之后，渠道同步比道歉更重要</h3>
+            <p>很多公告失误本身并不严重，真正让信息混乱的是旧通知未从首页、推送与群公告中撤下。撤回清单应当与通知正文一样被认真维护。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=600&q=80" alt="高校校园图书馆前的公告栏与指向通知发布处的指示牌" loading="lazy" width="600" height="450">
+          <div>
+            <h3>把纠错入口留在通知末尾的三个好处</h3>
+            <p>纠错入口能缩短发现错误到修正错误的时间，降低群聊误传带来的次生影响，也为发布规范改进积累真实案例。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于高校网站通知乌龙的常见问答</h2>
+        <p>点击问题即可展开答案，涵盖反馈渠道、复核时限与常见误区。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>高校网站通知乌龙最常见的形式是什么？</summary>
+          <p>常见形式包括通知误发、正文错版、附件错挂、跳转链接指向无关页面以及撤回公告未同步清理，多发生在多校区、多系统并行发布的场景。发布范围选择错误和版本未更新是最集中的两类原因。</p>
+        </details>
+        <details>
+          <summary>发现疑似通知乌龙后应该先做什么？</summary>
+          <p>先保留证据：截图页面、记录网址与发布时间，再通过通知末尾的发布部门电话或站内纠错单反馈。不要直接把未经核实的截图转发到群里，避免造成更大范围误读。</p>
+        </details>
+        <details>
+          <summary>通知发布后多久完成首轮复核比较合理？</summary>
+          <p>一般建议发布后30分钟内完成首轮复核，重点核对对象、时间、地点、附件与链接。涉及招生、考试、奖助学金的公告应执行双人复核，并保留复核记录。</p>
+        </details>
+        <details>
+          <summary>更正公告需要写哪些内容？</summary>
+          <p>应写明原通知标题与发布时间、错误内容、更正后内容、生效时间，以及受影响人群的处理方式。更正公告与旧通知应在同一入口可见，便于对照。</p>
+        </details>
+        <details>
+          <summary>学生可以参与通知质量监督吗？</summary>
+          <p>可以。很多学校设置信息公开电话与学生信息员机制，学生反馈是发现通知乌龙的重要来源。反馈时说明页面位置和具体疑点，能明显提高处理效率。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submit-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contribution</span>
+        <h2 id="submit-title">提交一条通知乌龙线索</h2>
+        <p>如果你在高校网站看到疑似通知误发、附件错挂或撤回不同步的情况，可以在这里留下线索，我们会在核实后整理为观察记录。</p>
+      </div>
+      <div class="banner">
+        <p>线索提交仅需填写学校类型、通知类别与问题描述，不涉及个人身份信息。你也可以先分享本页链接，让更多人了解通知核查的重要性。</p>
+        <div class="input-group">
+          <button class="btn btn-primary" type="button" id="openSubmit">填写线索</button>
+          <button class="btn btn-ghost" type="button" id="shareTip">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>高校网站通知乌龙</h3>
+        <p style="font-size:.9rem;margin:.2rem 0 0;color:#9fb2c8">关注高校网站通知乌龙、通知误发与公告纠错机制，提供校园信息发布的观察与建议。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#cases">典型乌龙案例</a></li>
+          <li><a href="#review">核查流程</a></li>
+          <li><a href="#timeline">事件脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>纠错反馈：feedback@example.edu-tongzhi.cn</li>
+          <li>信息核实：工作日 9:00–17:30</li>
+          <li><a href="#submit">提交通知乌龙线索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 高校网站通知乌龙观察 · 校园信息发布质量专题</span>
+      <span>内容为公开案例整理与规范建议，具体安排以学校官方通知为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="close" id="closeSubmit" type="button" aria-label="关闭线索提交弹窗">✕</button>
+    <h3 id="submitModalTitle">提交通知乌龙线索</h3>
+    <p>请尽量描述通知标题、页面位置与问题表现，方便我们核实整理。</p>
+    <form id="submitForm">
+      <div class="form-row">
+        <label for="schoolType">学校类型</label>
+        <select id="schoolType" required>
+          <option value="">请选择</option>
+          <option>本科院校</option>
+          <option>高职高专</option>
+          <option>研究生培养单位</option>
+          <option>其他</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="noticeType">通知类别</label>
+        <select id="noticeType" required>
+          <option value="">请选择</option>
+          <option>招生与考试</option>
+          <option>教务与选课</option>
+          <option>奖助学金</option>
+          <option>校园活动</option>
+          <option>其他公告</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="detail">问题描述</label>
+        <textarea id="detail" placeholder="例如：正文写的是第一教学楼，附件却是第二教学楼，且首页仍保留旧通知。" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="cancelSubmit">取消</button>
+        <button class="btn btn-primary" type="submit">提交线索</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var primaryNav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  primaryNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=820){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  var filterButtons=document.querySelectorAll('.filters button[data-filter]');
+  var cards=document.querySelectorAll('#caseList .card');
+  var searchInput=document.getElementById('caseSearch');
+  var searchBtn=document.getElementById('caseSearchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var type=card.getAttribute('data-type')||'';
+      var text=((card.getAttribute('data-text')||'')+' '+card.textContent).toLowerCase();
+      var okType=(activeFilter==='all'||type===activeFilter);
+      var okText=(!q||text.indexOf(q)>-1);
+      var show=okType&&okText;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  filterButtons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterButtons.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.mini-actions .like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.textContent=(liked?'赞 ':'赞 ')+(liked?base+1:base);
+    });
+  });
+  document.querySelectorAll('.mini-actions .save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyBtn.textContent='已复制链接';
+        showToast('本页链接已复制到剪贴板');
+        setTimeout(function(){copyBtn.textContent='复制本页链接';},2000);
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  var shareTip=document.getElementById('shareTip');
+  shareTip.addEventListener('click',function(){
+    showToast('分享提示：可复制本页链接发送给同学，一起留意通知版本');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var modal=document.getElementById('submitModal');
+  var openBtn=document.getElementById('openSubmit');
+  var closeBtn=document.getElementById('closeSubmit');
+  var cancelBtn=document.getElementById('cancelSubmit');
+  var form=document.getElementById('submitForm');
+  function openModal(){modal.classList.add('open');}
+  function closeModal(){modal.classList.remove('open');}
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  cancelBtn.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    showToast('线索已提交，感谢你的反馈');
+  });
+})();
+</script>
+</body>
+</html>
